@@ -1,0 +1,31 @@
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #ff4d4d !important; /* Vermelho esportivo */
+}
+
+.card {
+  transition: transform 0.3s ease;
+  background-color: #1e1e1e !important;
+  color: white !important;
+  border: 1px solid #333 !important;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #ff4d4d !important;
+}
+
+.card-img-top {
+  filter: grayscale(20%);
+  transition: filter 0.3s ease;
+}
+
+.card:hover .card-img-top {
+  filter: grayscale(0%);
+}
+
+.container {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
